@@ -1,0 +1,25 @@
+class Test{
+  public String tostring(){
+    String s="HEllo from test classs";
+    return s;
+  }
+}
+class Main{
+  public static void main(String args[]){
+    Test t=new Test();
+    System.out.println(t);
+  }
+}
+-----------------------------------------
+class Test{
+  public String toString(){
+    String s="HEllo from test classs";
+    return s;
+  }
+}
+class Main{
+  public static void main(String args[]){
+    Test t=new Test();
+    System.out.println(t);
+  }
+}

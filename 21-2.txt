@@ -1,0 +1,28 @@
+import java.util.*;
+ class Emp{
+     static String name;
+    static int sal,regno;
+    static void display()
+    {
+      System.out.println("From default function");
+    }
+    static void display(String name)
+    {
+     Emp.name=name;
+    }
+    static void display(int regno,int sal){
+      Emp.regno=regno;
+     Emp.sal=sal;
+      System.out.println("reg no:" + regno);
+      System.out.println("name:" +name);
+      System.out.println("salary:" +sal);
+    }
+ }
+     class Main{
+      public static void main(String args[]){
+        Emp.display();
+        Emp.display("Venus");
+        Emp.display(1001,20000);
+      }
+    }
+

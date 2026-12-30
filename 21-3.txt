@@ -1,0 +1,29 @@
+import java.util.*;
+ class Emp{
+     String name;
+     int sal,regno;
+     public Emp()
+    {
+      System.out.println("From default constructor");
+    }
+   public Emp(String name)
+    {
+     this.name=name;
+       System.out.println("name:" +name);
+    }
+    public Emp(int regno,int sal){
+      this.regno=regno;
+      this.sal=sal;
+      System.out.println("reg no:" + regno);
+    
+      System.out.println("salary:" +sal);
+    }
+ }
+     class Main{
+      public static void main(String args[]){
+        Emp e =new Emp();
+        e=new Emp("VEnus");
+        e=new Emp(101,1200000);
+      }
+    }
+

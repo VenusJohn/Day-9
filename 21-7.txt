@@ -1,0 +1,24 @@
+class A { int i, j; }
+class B { int i, j; }
+class C extends A { int k; }
+class Main {
+public static void main(String args[]) {
+A a = new A();
+B b = new B();
+C c = new C();
+if(a instanceof A)
+System.out.println("a is instance of A");
+if(b instanceof B)
+System.out.println("b is instance of B");
+if(c instanceof C)
+System.out.println("c is instance of C");
+if(c instanceof A)
+System.out.println("c can be cast to a");
+if(a instanceof C){
+  System.out.println("a can be cast to c");
+}
+  else{
+  System.out.println("a cannot be cast to c");
+  }
+}
+}

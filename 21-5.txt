@@ -1,0 +1,21 @@
+class Emp
+{
+public Emp()
+{
+System.out.println("From base class constructor");
+}
+}
+class Manager extends Emp
+{
+public Manager()
+{
+System.out.println("Sub class Constructor");
+}
+}
+class Main
+{
+public static void main(String args[])
+{
+Manager m = new Manager();
+}
+}

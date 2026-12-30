@@ -1,0 +1,56 @@
+class Emp
+{
+String Empname;
+void display()
+{
+System.out.println("Employee Name: " + Empname);
+}
+}
+class Manager extends Emp
+{
+String Manname;
+void display()
+{
+System.out.println("Employee Name: " + Empname);
+System.out.println("Manager Name: " + Manname);
+}
+}
+class Main
+{
+public static void main(String args[])
+{
+Manager m = new Manager();
+m.Empname = "ABC";
+m.Manname = "XYZ";
+m.display();
+}
+}
+-------------------------------------------------------
+class Emp
+{
+String Empname;
+void display()
+{
+System.out.println("Employee Name: " + Empname);
+}
+}
+class Manager extends Emp
+{
+String Manname;
+@Override
+void display()
+{
+System.out.println("Employee Name: " + Empname);
+System.out.println("Manager Name: " + Manname);
+}
+}
+class Main
+{
+public static void main(String args[])
+{
+Manager m = new Manager();
+m.Empname = "ABC";
+m.Manname = "XYZ";
+m.display();
+}
+}
